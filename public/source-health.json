@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T03:50:01.884Z",
+  "checkedAt": "2026-11-29T02:57:09.180Z",
   "results": [
     {
       "id": "openalex",
@@ -108,8 +108,8 @@
     },
     {
       "id": "osti",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "cinii",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 10
+      "count": 9
     },
     {
       "id": "worldbank",
@@ -273,8 +273,8 @@
     },
     {
       "id": "thesesfr",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "uottawa",
@@ -407,8 +407,8 @@
     },
     {
       "id": "asean",
-      "status": "working",
-      "count": 5
+      "status": "failed",
+      "detail": "HTTP 404"
     },
     {
       "id": "searca",
@@ -422,8 +422,8 @@
     },
     {
       "id": "scielo",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "europeana",
@@ -457,8 +457,8 @@
     },
     {
       "id": "clinicaltrials",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "federalregister",
@@ -552,8 +552,8 @@
     },
     {
       "id": "digitalnz",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "auckland",
