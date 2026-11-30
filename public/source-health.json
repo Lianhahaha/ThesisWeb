@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T02:57:09.180Z",
+  "checkedAt": "2026-11-30T03:16:39.792Z",
   "results": [
     {
       "id": "openalex",
@@ -83,8 +83,8 @@
     },
     {
       "id": "ads",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "inspire",
@@ -108,8 +108,8 @@
     },
     {
       "id": "osti",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "cinii",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 9
+      "count": 10
     },
     {
       "id": "worldbank",
@@ -138,8 +138,8 @@
     },
     {
       "id": "cgspace",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "idrc",
@@ -258,8 +258,8 @@
     },
     {
       "id": "core",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "ntu",
@@ -457,8 +457,8 @@
     },
     {
       "id": "clinicaltrials",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "federalregister",
@@ -542,8 +542,8 @@
     },
     {
       "id": "harvard",
-      "status": "unavailable",
-      "detail": "HTTP 429"
+      "status": "failed",
+      "detail": "HTTP 405"
     },
     {
       "id": "melbourne",
@@ -552,8 +552,8 @@
     },
     {
       "id": "digitalnz",
-      "status": "unavailable",
-      "detail": "HTTP 403"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "auckland",
