@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T10:33:36.781Z",
+  "checkedAt": "2026-12-02T17:22:44.546Z",
   "results": [
     {
       "id": "openalex",
@@ -63,8 +63,8 @@
     },
     {
       "id": "zbmath",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "zenodo",
@@ -108,8 +108,8 @@
     },
     {
       "id": "osti",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "cinii",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 9
+      "count": 6
     },
     {
       "id": "worldbank",
@@ -347,13 +347,13 @@
     },
     {
       "id": "vietnamjol",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "courtlistener",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "ncjrs",
@@ -552,8 +552,8 @@
     },
     {
       "id": "digitalnz",
-      "status": "unavailable",
-      "detail": "HTTP 403"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "auckland",
