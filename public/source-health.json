@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T17:22:44.546Z",
+  "checkedAt": "2026-12-03T21:27:56.270Z",
   "results": [
     {
       "id": "openalex",
@@ -13,8 +13,8 @@
     },
     {
       "id": "semanticscholar",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "rate limited (429)"
     },
     {
       "id": "springer",
@@ -28,8 +28,8 @@
     },
     {
       "id": "europepmc",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "pubmed",
@@ -38,8 +38,8 @@
     },
     {
       "id": "arxiv",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "rate limited (429)"
     },
     {
       "id": "eric",
@@ -108,8 +108,8 @@
     },
     {
       "id": "osti",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "cinii",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 6
+      "count": 10
     },
     {
       "id": "worldbank",
@@ -283,8 +283,8 @@
     },
     {
       "id": "usask",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "adelaide",
@@ -397,8 +397,8 @@
     },
     {
       "id": "ejournalsph",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "saliksik",
@@ -482,8 +482,8 @@
     },
     {
       "id": "epfl",
-      "status": "working",
-      "count": 10
+      "status": "failed",
+      "detail": "HTTP 405"
     },
     {
       "id": "gatech",
@@ -597,8 +597,8 @@
     },
     {
       "id": "pedro",
-      "status": "working",
-      "count": 6
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "philpolitics",
