@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T21:27:56.270Z",
+  "checkedAt": "2026-12-04T11:01:48.833Z",
   "results": [
     {
       "id": "openalex",
@@ -13,8 +13,8 @@
     },
     {
       "id": "semanticscholar",
-      "status": "unavailable",
-      "detail": "rate limited (429)"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "springer",
@@ -38,8 +38,8 @@
     },
     {
       "id": "arxiv",
-      "status": "unavailable",
-      "detail": "rate limited (429)"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "eric",
@@ -238,8 +238,8 @@
     },
     {
       "id": "nber",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "openlibrary",
@@ -352,8 +352,8 @@
     },
     {
       "id": "courtlistener",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "ncjrs",
@@ -477,13 +477,13 @@
     },
     {
       "id": "mit",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 429"
     },
     {
       "id": "epfl",
-      "status": "failed",
-      "detail": "HTTP 405"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "gatech",
@@ -597,8 +597,8 @@
     },
     {
       "id": "pedro",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 6
     },
     {
       "id": "philpolitics",
