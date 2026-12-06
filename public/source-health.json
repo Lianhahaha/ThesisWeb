@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T03:30:10.150Z",
+  "checkedAt": "2026-12-06T03:07:15.582Z",
   "results": [
     {
       "id": "openalex",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 6
+      "count": 7
     },
     {
       "id": "worldbank",
@@ -198,8 +198,8 @@
     },
     {
       "id": "bdtd",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "ndltd",
@@ -273,8 +273,8 @@
     },
     {
       "id": "thesesfr",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "uottawa",
@@ -307,8 +307,8 @@
     },
     {
       "id": "upv",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 503"
     },
     {
       "id": "plaridel",
@@ -362,8 +362,8 @@
     },
     {
       "id": "herdin",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "serpp",
@@ -437,8 +437,8 @@
     },
     {
       "id": "persee",
-      "status": "unavailable",
-      "detail": "HTTP 503"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "ctis",
@@ -477,8 +477,8 @@
     },
     {
       "id": "mit",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 429"
     },
     {
       "id": "epfl",
@@ -542,8 +542,8 @@
     },
     {
       "id": "harvard",
-      "status": "failed",
-      "detail": "HTTP 405"
+      "status": "unavailable",
+      "detail": "HTTP 429"
     },
     {
       "id": "melbourne",
@@ -552,8 +552,8 @@
     },
     {
       "id": "digitalnz",
-      "status": "unavailable",
-      "detail": "HTTP 403"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "auckland",
