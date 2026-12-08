@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T03:09:31.802Z",
+  "checkedAt": "2026-12-08T07:32:22.758Z",
   "results": [
     {
       "id": "openalex",
@@ -63,8 +63,8 @@
     },
     {
       "id": "zbmath",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "zenodo",
@@ -83,8 +83,8 @@
     },
     {
       "id": "ads",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "inspire",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 7
+      "count": 10
     },
     {
       "id": "worldbank",
@@ -273,8 +273,8 @@
     },
     {
       "id": "thesesfr",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "uottawa",
@@ -397,8 +397,8 @@
     },
     {
       "id": "ejournalsph",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "saliksik",
@@ -477,8 +477,8 @@
     },
     {
       "id": "mit",
-      "status": "unavailable",
-      "detail": "HTTP 429"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "epfl",
