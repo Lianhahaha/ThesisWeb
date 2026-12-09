@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T07:32:22.758Z",
+  "checkedAt": "2026-12-09T06:35:43.668Z",
   "results": [
     {
       "id": "openalex",
@@ -63,8 +63,8 @@
     },
     {
       "id": "zbmath",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "zenodo",
@@ -98,8 +98,8 @@
     },
     {
       "id": "datacite",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "nist",
@@ -238,8 +238,8 @@
     },
     {
       "id": "nber",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "openlibrary",
@@ -397,8 +397,8 @@
     },
     {
       "id": "ejournalsph",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "saliksik",
@@ -487,8 +487,8 @@
     },
     {
       "id": "gatech",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "toronto",
@@ -552,8 +552,8 @@
     },
     {
       "id": "digitalnz",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "auckland",
