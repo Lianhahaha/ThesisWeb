@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T11:31:54.832Z",
+  "checkedAt": "2026-12-12T11:49:35.131Z",
   "results": [
     {
       "id": "openalex",
@@ -28,8 +28,8 @@
     },
     {
       "id": "europepmc",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "pubmed",
@@ -73,8 +73,8 @@
     },
     {
       "id": "hal",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "openaire",
@@ -98,8 +98,8 @@
     },
     {
       "id": "datacite",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "nist",
@@ -108,8 +108,8 @@
     },
     {
       "id": "osti",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "cinii",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 10
+      "count": 4
     },
     {
       "id": "worldbank",
@@ -143,8 +143,8 @@
     },
     {
       "id": "idrc",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "pmc",
@@ -238,8 +238,8 @@
     },
     {
       "id": "nber",
-      "status": "failed",
-      "detail": "sent a web page instead of data (blocked or down)"
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "openlibrary",
@@ -273,8 +273,8 @@
     },
     {
       "id": "thesesfr",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "uottawa",
@@ -372,8 +372,8 @@
     },
     {
       "id": "krishikosh",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "upd",
@@ -477,18 +477,18 @@
     },
     {
       "id": "mit",
+      "status": "working",
+      "count": 10
+    },
+    {
+      "id": "epfl",
       "status": "failed",
       "detail": "HTTP 405"
     },
     {
-      "id": "epfl",
-      "status": "working",
-      "count": 10
-    },
-    {
       "id": "gatech",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "toronto",
@@ -517,8 +517,8 @@
     },
     {
       "id": "arizona",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "unsw",
