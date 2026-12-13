@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T11:49:35.131Z",
+  "checkedAt": "2026-12-13T09:34:33.006Z",
   "results": [
     {
       "id": "openalex",
@@ -13,8 +13,8 @@
     },
     {
       "id": "semanticscholar",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "rate limited (429)"
     },
     {
       "id": "springer",
@@ -38,8 +38,8 @@
     },
     {
       "id": "arxiv",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "eric",
@@ -83,8 +83,8 @@
     },
     {
       "id": "ads",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "inspire",
@@ -108,8 +108,8 @@
     },
     {
       "id": "osti",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "cinii",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 4
+      "count": 2
     },
     {
       "id": "worldbank",
@@ -143,8 +143,8 @@
     },
     {
       "id": "idrc",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "pmc",
@@ -238,8 +238,8 @@
     },
     {
       "id": "nber",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "openlibrary",
@@ -268,13 +268,13 @@
     },
     {
       "id": "upspace",
-      "status": "working",
-      "count": 10
+      "status": "failed",
+      "detail": "HTTP 400"
     },
     {
       "id": "thesesfr",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "uottawa",
@@ -487,8 +487,8 @@
     },
     {
       "id": "gatech",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "toronto",
