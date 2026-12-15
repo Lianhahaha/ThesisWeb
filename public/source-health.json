@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T09:58:16.720Z",
+  "checkedAt": "2026-12-15T16:01:45.401Z",
   "results": [
     {
       "id": "openalex",
@@ -28,8 +28,8 @@
     },
     {
       "id": "europepmc",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "pubmed",
@@ -98,8 +98,8 @@
     },
     {
       "id": "datacite",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "nist",
@@ -124,7 +124,7 @@
     {
       "id": "figshare",
       "status": "working",
-      "count": 6
+      "count": 7
     },
     {
       "id": "worldbank",
@@ -273,8 +273,8 @@
     },
     {
       "id": "thesesfr",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "uottawa",
@@ -352,8 +352,8 @@
     },
     {
       "id": "courtlistener",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "ncjrs",
@@ -392,13 +392,13 @@
     },
     {
       "id": "pnu",
-      "status": "failed",
-      "detail": "HTTP 409"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "ejournalsph",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "saliksik",
@@ -408,7 +408,7 @@
     {
       "id": "asean",
       "status": "unavailable",
-      "detail": "fetch failed"
+      "detail": "HTTP 500"
     },
     {
       "id": "searca",
@@ -417,8 +417,8 @@
     },
     {
       "id": "pcaarrd",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "scielo",
@@ -497,8 +497,8 @@
     },
     {
       "id": "cornell",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 429"
     },
     {
       "id": "duke",
