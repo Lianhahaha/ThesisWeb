@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T01:08:06.808Z",
+  "checkedAt": "2026-12-20T00:38:41.649Z",
   "results": [
     {
       "id": "openalex",
@@ -98,8 +98,8 @@
     },
     {
       "id": "datacite",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "nist",
@@ -193,8 +193,8 @@
     },
     {
       "id": "lareferencia",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "bdtd",
@@ -273,8 +273,8 @@
     },
     {
       "id": "thesesfr",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "uottawa",
@@ -293,7 +293,8 @@
     },
     {
       "id": "wisc",
-      "status": "not-run"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "elib",
@@ -367,8 +368,8 @@
     },
     {
       "id": "serpp",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "krishikosh",
@@ -397,8 +398,8 @@
     },
     {
       "id": "ejournalsph",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "failed",
+      "detail": "unexpected page"
     },
     {
       "id": "saliksik",
