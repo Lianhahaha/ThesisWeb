@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T01:02:42.732Z",
+  "checkedAt": "2026-12-22T03:11:52.013Z",
   "results": [
     {
       "id": "openalex",
@@ -38,8 +38,8 @@
     },
     {
       "id": "arxiv",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "eric",
@@ -63,8 +63,8 @@
     },
     {
       "id": "zbmath",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "zenodo",
@@ -83,8 +83,8 @@
     },
     {
       "id": "ads",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "inspire",
@@ -98,8 +98,8 @@
     },
     {
       "id": "datacite",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "nist",
@@ -118,13 +118,13 @@
     },
     {
       "id": "jstage",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "figshare",
       "status": "working",
-      "count": 10
+      "count": 2
     },
     {
       "id": "worldbank",
@@ -184,7 +184,7 @@
     {
       "id": "agris",
       "status": "working",
-      "count": 17
+      "count": 19
     },
     {
       "id": "gbif",
@@ -348,8 +348,8 @@
     },
     {
       "id": "vietnamjol",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "courtlistener",
@@ -363,8 +363,8 @@
     },
     {
       "id": "herdin",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "serpp",
@@ -373,8 +373,8 @@
     },
     {
       "id": "krishikosh",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "upd",
@@ -398,8 +398,8 @@
     },
     {
       "id": "ejournalsph",
-      "status": "failed",
-      "detail": "unexpected page"
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "saliksik",
@@ -483,13 +483,13 @@
     },
     {
       "id": "epfl",
-      "status": "failed",
-      "detail": "HTTP 405"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "gatech",
       "status": "unavailable",
-      "detail": "HTTP 503"
+      "detail": "fetch failed"
     },
     {
       "id": "toronto",
@@ -503,8 +503,8 @@
     },
     {
       "id": "duke",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "fetch failed"
     },
     {
       "id": "vtech",
