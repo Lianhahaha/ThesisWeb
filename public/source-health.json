@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T02:04:30.928Z",
+  "checkedAt": "2026-12-24T02:22:43.406Z",
   "results": [
     {
       "id": "openalex",
@@ -128,8 +128,8 @@
     },
     {
       "id": "worldbank",
-      "status": "unavailable",
-      "detail": "HTTP 503"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "fao",
@@ -193,8 +193,8 @@
     },
     {
       "id": "lareferencia",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "bdtd",
@@ -278,8 +278,8 @@
     },
     {
       "id": "uottawa",
-      "status": "failed",
-      "detail": "sent a web page instead of data (blocked or down)"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "usask",
@@ -348,8 +348,8 @@
     },
     {
       "id": "vietnamjol",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "courtlistener",
@@ -398,8 +398,8 @@
     },
     {
       "id": "ejournalsph",
-      "status": "failed",
-      "detail": "unexpected page"
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "saliksik",
@@ -488,8 +488,8 @@
     },
     {
       "id": "gatech",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "toronto",
@@ -543,8 +543,8 @@
     },
     {
       "id": "harvard",
-      "status": "unavailable",
-      "detail": "HTTP 429"
+      "status": "failed",
+      "detail": "HTTP 405"
     },
     {
       "id": "melbourne",
