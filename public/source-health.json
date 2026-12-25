@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T02:22:43.406Z",
+  "checkedAt": "2026-12-25T02:18:45.007Z",
   "results": [
     {
       "id": "openalex",
@@ -18,8 +18,8 @@
     },
     {
       "id": "springer",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 502"
     },
     {
       "id": "doaj",
@@ -38,8 +38,8 @@
     },
     {
       "id": "arxiv",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "eric",
@@ -63,8 +63,8 @@
     },
     {
       "id": "zbmath",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "zenodo",
@@ -98,8 +98,8 @@
     },
     {
       "id": "datacite",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "nist",
@@ -193,8 +193,8 @@
     },
     {
       "id": "lareferencia",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "bdtd",
@@ -348,8 +348,8 @@
     },
     {
       "id": "vietnamjol",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "courtlistener",
@@ -453,8 +453,8 @@
     },
     {
       "id": "isrctn",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 503"
     },
     {
       "id": "clinicaltrials",
@@ -483,8 +483,8 @@
     },
     {
       "id": "epfl",
-      "status": "failed",
-      "detail": "HTTP 405"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "gatech",
@@ -543,8 +543,8 @@
     },
     {
       "id": "harvard",
-      "status": "failed",
-      "detail": "HTTP 405"
+      "status": "unavailable",
+      "detail": "HTTP 429"
     },
     {
       "id": "melbourne",
@@ -553,8 +553,8 @@
     },
     {
       "id": "digitalnz",
-      "status": "unavailable",
-      "detail": "HTTP 403"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "auckland",
