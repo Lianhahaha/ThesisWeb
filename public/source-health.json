@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T02:09:17.546Z",
+  "checkedAt": "2026-12-27T01:20:30.503Z",
   "results": [
     {
       "id": "openalex",
@@ -8,8 +8,8 @@
     },
     {
       "id": "crossref",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "semanticscholar",
@@ -98,8 +98,8 @@
     },
     {
       "id": "datacite",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "nist",
@@ -273,8 +273,8 @@
     },
     {
       "id": "thesesfr",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "uottawa",
@@ -478,13 +478,13 @@
     },
     {
       "id": "mit",
-      "status": "working",
-      "count": 10
+      "status": "failed",
+      "detail": "HTTP 405"
     },
     {
       "id": "epfl",
-      "status": "working",
-      "count": 10
+      "status": "failed",
+      "detail": "HTTP 405"
     },
     {
       "id": "gatech",
@@ -518,8 +518,8 @@
     },
     {
       "id": "arizona",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "unsw",
