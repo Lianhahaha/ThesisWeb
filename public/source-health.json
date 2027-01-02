@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T02:35:48.697Z",
+  "checkedAt": "2027-01-02T02:33:41.011Z",
   "results": [
     {
       "id": "openalex",
@@ -53,8 +53,8 @@
     },
     {
       "id": "huggingface",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 500"
     },
     {
       "id": "openreview",
@@ -118,8 +118,8 @@
     },
     {
       "id": "jstage",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "figshare",
@@ -218,8 +218,8 @@
     },
     {
       "id": "seafdec",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "nice",
@@ -233,8 +233,8 @@
     },
     {
       "id": "who",
-      "status": "unavailable",
-      "detail": "fetch failed"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "nber",
@@ -293,8 +293,8 @@
     },
     {
       "id": "wisc",
-      "status": "unavailable",
-      "detail": "The operation was aborted due to timeout"
+      "status": "working",
+      "count": 10
     },
     {
       "id": "elib",
@@ -333,18 +333,18 @@
     },
     {
       "id": "banglajol",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "nepjol",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "mongoliajol",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "vietnamjol",
@@ -483,8 +483,8 @@
     },
     {
       "id": "epfl",
-      "status": "working",
-      "count": 10
+      "status": "failed",
+      "detail": "HTTP 405"
     },
     {
       "id": "gatech",
@@ -543,18 +543,18 @@
     },
     {
       "id": "harvard",
-      "status": "unavailable",
-      "detail": "HTTP 429"
+      "status": "failed",
+      "detail": "HTTP 405"
     },
     {
       "id": "melbourne",
-      "status": "working",
-      "count": 10
+      "status": "failed",
+      "detail": "sent a web page instead of data (blocked or down)"
     },
     {
       "id": "digitalnz",
-      "status": "working",
-      "count": 10
+      "status": "unavailable",
+      "detail": "HTTP 403"
     },
     {
       "id": "auckland",
